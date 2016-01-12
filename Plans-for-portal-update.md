@@ -9,6 +9,7 @@ Currently we are investigating the idea of including a CMS and the best way this
 New Idea:
 Use the Ghost blogging platform as a CMS and create the front-end with handlebar.js. Store the whole project in Github but host the Ghost app on Heroku. The Content is managed in Ghost, a push to the .git will trigger deployment to Heroku with Travis-CI.
 
+Following this guide: https://blog.kida.io/ghost-on-heroku/
 
 ***
 Old:
